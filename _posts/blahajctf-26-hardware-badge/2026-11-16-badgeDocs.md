@@ -84,19 +84,20 @@ The challenge descriptions and docs will use the following conventions:
 - `.` to represent `AND`. For example `A.B` represents `A AND B`
 - `+` to represent `OR`. For example `A+B` represents `A OR B`
 - `'` to represent `NOT`. For example `A'` represents `NOT A`
-- `^` to represent `XOR`. For example `A^B` is equivalent to `A XOR B`
+- `^` to represent `XOR`. For example `A^B` represents `A XOR B`
 - The order of operations is `NOT` (highest priority) > `AND` > `XOR` > `OR`
 - Similar to arithmetic, brackets can be used to denote order of operations
 
-A logic circuit may be expressed as an equation using the above conventions: `W = (A+B)'+C'.D'`
+A logic circuit may be expressed as an equation using the above conventions: `W = (A+B)' + C'.D'`
 
 ## Trivia: random facts about this badge
 - The badge is a 4 layered PCB
-- The badge uses the ICs (integrated circuits) from the 74LS series, a family of low-power Schottky transistor-transistor logic (TTL) ICs
+- The badge uses ICs (integrated circuits) from the 74LS series, a family of low-power Schottky transistor-transistor logic (TTL) ICs
     - _74LS08_ for `AND` gates
     - _74LS32_ for `OR` gates
     - _74LS04_ for `NOT` gates
     - _74LS86_ for `XOR` gates
+- The PCB project files are open source and can be found [here](https://github.com/DevNerdGR/bCTF26-hardware-badge).
 - There are easter eggs in this hardware badge :D
 
 
